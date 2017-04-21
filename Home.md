@@ -1,0 +1,3 @@
+Welcome to the Adanicx wiki!
+
+-To be actually created when I'm not binging YouTube videos...
